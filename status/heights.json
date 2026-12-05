@@ -1,0 +1,21 @@
+{
+ "schema": 1,
+ "product": "heights",
+ "title": "ECMWF 500 hPa height contours",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-05T23:18:37Z",
+ "updated": "2026-12-05T23:18:37Z",
+ "hour": "2026-12-06T00:00:00Z",
+ "modelRun": "2026-12-05T12:00:00Z",
+ "source": "ECMWF IFS",
+ "hours": [
+  "2026-12-06T00:00:00Z"
+ ],
+ "files": {
+  "gh-500.json": {
+   "bytes": 173330,
+   "sha256": "2f4950c4c27280443114ec7f6d51c817f97112feeb41a1326d801d193a9e4b5e"
+  }
+ }
+}

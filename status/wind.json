@@ -1,0 +1,108 @@
+{
+ "schema": 1,
+ "product": "wind",
+ "title": "ECMWF 10 m wind and its speed, 2 m and 850 hPa temperature, cloud cover, sea-level pressure and 500 hPa heights",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-05T23:18:37Z",
+ "updated": "2026-12-05T23:18:37Z",
+ "hour": "2026-12-06T00:00:00Z",
+ "modelRun": "2026-12-05T12:00:00Z",
+ "source": "ECMWF IFS",
+ "hours": [
+  "2026-12-06T00:00:00Z"
+ ],
+ "files": {
+  "air-850.json": {
+   "bytes": 5288149,
+   "sha256": "130969a9f2a4b70abb200071c1ea0d6076fd2e98b7a96dde7721b3c6af5e8598"
+  },
+  "air-850.v20261205T2100Z.json": {
+   "bytes": 5284581
+  },
+  "air-850.v20261206T0000Z.json": {
+   "bytes": 5285376
+  },
+  "air-850.v20261208T0000Z.json": {
+   "bytes": 5281275
+  },
+  "air.json": {
+   "bytes": 5248329,
+   "sha256": "b859fdf1e9c8f351976f2ae03db544388ced27d071b1cbee93b1c7bd1a045f97"
+  },
+  "air.v20261205T2100Z.json": {
+   "bytes": 5245392
+  },
+  "air.v20261206T0000Z.json": {
+   "bytes": 5245656
+  },
+  "air.v20261208T0000Z.json": {
+   "bytes": 5268961
+  },
+  "cloud.json": {
+   "bytes": 4726751,
+   "sha256": "0ecdbbc322bf2fe1c54797be7ac77e1e16e087532c0bd8e27fe22d9b72fe1ea9"
+  },
+  "cloud.v20261205T2100Z.json": {
+   "bytes": 4722369
+  },
+  "cloud.v20261206T0000Z.json": {
+   "bytes": 4724028
+  },
+  "cloud.v20261208T0000Z.json": {
+   "bytes": 4724946
+  },
+  "hgt500-ecmwf.json": {
+   "bytes": 7270784,
+   "sha256": "c4e2b2f4b297eb9e0ba3cdaf1f10f485b9cb139d73ee83e5048b22c1e19c5873"
+  },
+  "hgt500-ecmwf.v20261205T2100Z.json": {
+   "bytes": 7267885
+  },
+  "hgt500-ecmwf.v20261206T0000Z.json": {
+   "bytes": 7267886
+  },
+  "hgt500-ecmwf.v20261208T0000Z.json": {
+   "bytes": 7267886
+  },
+  "mslp-ecmwf.json": {
+   "bytes": 7067119,
+   "sha256": "93b08effce6b62e69543b0acbecf6aca394a210a81f8b7026a73249e4755b5c9"
+  },
+  "mslp-ecmwf.v20261205T2100Z.json": {
+   "bytes": 7064292
+  },
+  "mslp-ecmwf.v20261206T0000Z.json": {
+   "bytes": 7064271
+  },
+  "mslp-ecmwf.v20261208T0000Z.json": {
+   "bytes": 7065886
+  },
+  "wind.json": {
+   "bytes": 9515019,
+   "sha256": "94e220f1341df06c6b04364104e43436899269161907c61b84af99cbb56a8b3a"
+  },
+  "wind.v20261205T2100Z.json": {
+   "bytes": 9509988
+  },
+  "wind.v20261206T0000Z.json": {
+   "bytes": 9509622
+  },
+  "wind.v20261208T0000Z.json": {
+   "bytes": 9496912
+  },
+  "wspd-ecmwf.json": {
+   "bytes": 4328789,
+   "sha256": "9b0ce0a99d07c25ba445deb6e09ddabcd97d8def56e38d80b9e26a5e34a51629"
+  },
+  "wspd-ecmwf.v20261205T2100Z.json": {
+   "bytes": 4328801
+  },
+  "wspd-ecmwf.v20261206T0000Z.json": {
+   "bytes": 4325941
+  },
+  "wspd-ecmwf.v20261208T0000Z.json": {
+   "bytes": 4310115
+  }
+ }
+}
