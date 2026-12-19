@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "product": "waves",
+ "title": "ECWAM significant wave height",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-19T13:19:28Z",
+ "updated": "2026-12-19T13:19:28Z",
+ "hour": "2026-12-19T12:00:00Z",
+ "modelRun": "2026-12-19T06:00:00Z",
+ "source": "ECMWF ECWAM",
+ "hours": [
+  "2026-12-19T12:00:00Z"
+ ],
+ "files": {
+  "waves.json": {
+   "bytes": 4529322,
+   "sha256": "affcfa2e21226ae680db764f9b544c6677cee6077109167877a77f3b5a1b0237"
+  },
+  "waves.v20261219T1200Z.json": {
+   "bytes": 4528125
+  },
+  "waves.v20261219T1500Z.json": {
+   "bytes": 4528241
+  },
+  "waves.v20261219T1800Z.json": {
+   "bytes": 4528239
+  }
+ }
+}
