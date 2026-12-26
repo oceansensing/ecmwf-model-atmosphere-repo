@@ -1,0 +1,67 @@
+{
+ "schema": 1,
+ "product": "wind",
+ "title": "ECMWF 10 m wind and its speed, 2 m and 850 hPa temperature, cloud cover, sea-level pressure and 500 hPa heights",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T19:18:19Z",
+ "began": "2026-12-26T19:17:53Z",
+ "updated": "2026-12-26T17:19:13Z",
+ "hour": "2026-12-26T18:00:00Z",
+ "modelRun": "2026-12-26T06:00:00Z",
+ "source": "ECMWF IFS",
+ "hours": [
+  "2026-12-26T18:00:00Z"
+ ],
+ "files": {
+  "air-850.json": {
+   "bytes": 5252127,
+   "sha256": "4a91c11dd082b176c80a0cb006d81b4fa86add822eb2881f8b2a65318dc4da35"
+  },
+  "air-850.v20261226T1800Z.json": {
+   "bytes": 5249354
+  },
+  "air.json": {
+   "bytes": 5286715,
+   "sha256": "e17ab98b7b969c9ff046eaed0eb944fff9121509cba0c5759e5eccd8269e212c"
+  },
+  "air.v20261226T1800Z.json": {
+   "bytes": 5284042
+  },
+  "cloud.json": {
+   "bytes": 4706783,
+   "sha256": "7ea9c0300d01ea1b06f5e0ec60f01573be1ce73b3c33bb6a4a2dbfa5432b9206"
+  },
+  "cloud.v20261226T1800Z.json": {
+   "bytes": 4704060
+  },
+  "hgt500-ecmwf.json": {
+   "bytes": 7270784,
+   "sha256": "8ad0e0a7e8544a7e15bc16f2aed3b433e689ff0d89eca2de689cb143f8fc1119"
+  },
+  "hgt500-ecmwf.v20261226T1800Z.json": {
+   "bytes": 7267886
+  },
+  "mslp-ecmwf.json": {
+   "bytes": 6987992,
+   "sha256": "27c8b360d772db0a6bfd4d4f06869be7bab46d4d2665ca2d9a5289eb3d7364fa"
+  },
+  "mslp-ecmwf.v20261226T1800Z.json": {
+   "bytes": 6985144
+  },
+  "wind.json": {
+   "bytes": 9531616,
+   "sha256": "cadf0b6213c023fb7fefea18bedde50b0cfd55aae5f5a7fb61ea567494809c89"
+  },
+  "wind.v20261226T1800Z.json": {
+   "bytes": 9526219
+  },
+  "wspd-ecmwf.json": {
+   "bytes": 4329633,
+   "sha256": "511f107e332664045b27f60782d681db2223df7ac9062135696f44dbe6d89c9d"
+  },
+  "wspd-ecmwf.v20261226T1800Z.json": {
+   "bytes": 4326785
+  }
+ }
+}

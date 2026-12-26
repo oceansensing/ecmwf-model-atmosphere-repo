@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "product": "waves",
+ "title": "ECWAM significant wave height, peak and mean wave period and mean wave direction",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T19:18:19Z",
+ "began": "2026-12-26T19:17:57Z",
+ "updated": "2026-12-26T17:19:13Z",
+ "hour": "2026-12-26T18:00:00Z",
+ "modelRun": "2026-12-26T06:00:00Z",
+ "source": "ECMWF ECWAM",
+ "hours": [
+  "2026-12-26T18:00:00Z"
+ ],
+ "files": {
+  "wavedir-ecmwf.json": {
+   "bytes": 8592146,
+   "sha256": "4ea1cf78de3bb377b396dfb364d36a540ab6cd649c93bdcf45a9f888daf0c87b"
+  },
+  "wavedir-ecmwf.v20261226T1800Z.json": {
+   "bytes": 8586299
+  },
+  "wavemp-ecmwf.json": {
+   "bytes": 4773761,
+   "sha256": "2e46ad07eb6226eb1ec9531a74404c17ba9a0834747dafd2cb1b19cec80b1057"
+  },
+  "wavemp-ecmwf.v20261226T1800Z.json": {
+   "bytes": 4770863
+  },
+  "wavepp-ecmwf.json": {
+   "bytes": 4953808,
+   "sha256": "bcdb9326dac985b5f9d355d4d061d71405ca3d2d2d64323bdfb434e6ee4f90c4"
+  },
+  "wavepp-ecmwf.v20261226T1800Z.json": {
+   "bytes": 4950910
+  },
+  "waves.json": {
+   "bytes": 4528731,
+   "sha256": "6fcf9191a057f67cc540b4c36dfdb29389775e399ee20f1ce6232d1e03daaa8b"
+  },
+  "waves.v20261226T1800Z.json": {
+   "bytes": 4526008
+  }
+ }
+}

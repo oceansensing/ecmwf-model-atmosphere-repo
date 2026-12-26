@@ -1,0 +1,87 @@
+{
+ "schema": 2,
+ "contract": 1,
+ "generated": "2026-12-26T19:18:19Z",
+ "mode": "full",
+ "run": {
+  "id": "51995675068",
+  "url": "https://github.com/oceansensing/ecmwf-model-atmosphere-repo/actions/runs/51995675068"
+ },
+ "schedule": {
+  "crons": [
+   "13 * * * *"
+  ],
+  "longestGapHours": 1.0
+ },
+ "products": {
+  "wind": {
+   "title": "ECMWF 10 m wind and its speed, 2 m and 850 hPa temperature, cloud cover, sea-level pressure and 500 hPa heights",
+   "roots": [
+    "wind.json",
+    "air.json",
+    "cloud.json",
+    "air-850.json",
+    "hgt500-ecmwf.json",
+    "mslp-ecmwf.json",
+    "wspd-ecmwf.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T19:18:19Z",
+   "updated": "2026-12-26T17:19:13Z",
+   "hour": "2026-12-26T18:00:00Z",
+   "modelRun": "2026-12-26T06:00:00Z",
+   "source": "ECMWF IFS",
+   "hours": [
+    "2026-12-26T18:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 1.31,
+   "nearestOffsetHours": 1.31
+  },
+  "heights": {
+   "title": "ECMWF 500 hPa height contours",
+   "roots": [
+    "gh-500.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T19:18:19Z",
+   "updated": "2026-12-26T17:19:13Z",
+   "hour": "2026-12-26T18:00:00Z",
+   "modelRun": "2026-12-26T06:00:00Z",
+   "source": "ECMWF IFS",
+   "hours": [
+    "2026-12-26T18:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 1.31,
+   "nearestOffsetHours": 1.31
+  },
+  "waves": {
+   "title": "ECWAM significant wave height, peak and mean wave period and mean wave direction",
+   "roots": [
+    "waves.json",
+    "wavepp-ecmwf.json",
+    "wavemp-ecmwf.json",
+    "wavedir-ecmwf.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T19:18:19Z",
+   "updated": "2026-12-26T17:19:13Z",
+   "hour": "2026-12-26T18:00:00Z",
+   "modelRun": "2026-12-26T06:00:00Z",
+   "source": "ECMWF ECWAM",
+   "hours": [
+    "2026-12-26T18:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 1.31,
+   "nearestOffsetHours": 1.31
+  }
+ }
+}
