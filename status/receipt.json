@@ -1,0 +1,23 @@
+{
+ "schema": 1,
+ "generated": "2027-01-02T12:23:31Z",
+ "mode": "full",
+ "fates": {
+  "wind": "fresh",
+  "heights": "fresh",
+  "waves": "fresh",
+  "weather": "fresh",
+  "sky": "fresh",
+  "raintotal-ecmwf": "fresh",
+  "snowtotal-ecmwf": "fresh",
+  "raintotal-ecmwf-fell": "fresh",
+  "snowtotal-ecmwf-fell": "fresh"
+ },
+ "reasons": {},
+ "built": {},
+ "withheld": {},
+ "deploy": true,
+ "notes": [],
+ "behind": [],
+ "tile_keys": {}
+}

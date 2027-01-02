@@ -1,0 +1,61 @@
+{
+ "schema": 1,
+ "product": "snowtotal-ecmwf-fell",
+ "title": "Snow that fell, last 6 hours to 7 days, the world (ECMWF)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T12:23:31Z",
+ "began": "2027-01-02T12:22:01Z",
+ "updated": "2027-01-02T12:23:31Z",
+ "hour": "2027-01-02T12:00:00Z",
+ "modelRun": null,
+ "source": "ECMWF, Integrated Forecasting System (IFS), open data",
+ "hours": [
+  "2027-01-02T12:00:00Z"
+ ],
+ "files": {
+  "snowtotal-ecmwf-fell-120h.json": {
+   "bytes": 2590246
+  },
+  "snowtotal-ecmwf-fell-144h.json": {
+   "bytes": 2628486
+  },
+  "snowtotal-ecmwf-fell-168h.json": {
+   "bytes": 2655971
+  },
+  "snowtotal-ecmwf-fell-48h.json": {
+   "bytes": 2471725
+  },
+  "snowtotal-ecmwf-fell-6h.json": {
+   "bytes": 2309871
+  },
+  "snowtotal-ecmwf-fell-72h.json": {
+   "bytes": 2518675
+  },
+  "snowtotal-ecmwf-fell-96h.json": {
+   "bytes": 2556881
+  },
+  "snowtotal-ecmwf-fell.coverage.json": {
+   "bytes": 2076672
+  },
+  "snowtotal-ecmwf-fell.json": {
+   "bytes": 2400768,
+   "sha256": "c5d4fb567f6ab31190bd212c8dc6cbb1a1afaddf025488f66e4a6de03a829ad9"
+  }
+ },
+ "health": {
+  "snowtotal-ecmwf-fell": {
+   "root": "snowtotal-ecmwf-fell.json",
+   "servers": [
+    {
+     "name": "ECMWF's copy on Google's cloud",
+     "state": "ok",
+     "asked": 1,
+     "unanswered": 0,
+     "kept": 0,
+     "failedRuns": 0
+    }
+   ]
+  }
+ }
+}

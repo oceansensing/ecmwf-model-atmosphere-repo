@@ -1,0 +1,277 @@
+{
+ "schema": 2,
+ "contract": 1,
+ "generated": "2027-01-02T12:23:31Z",
+ "mode": "full",
+ "run": {
+  "id": "53296385713",
+  "url": "https://github.com/oceansensing/ecmwf-model-atmosphere-repo/actions/runs/53296385713"
+ },
+ "schedule": {
+  "crons": [
+   "13 * * * *"
+  ],
+  "longestGapHours": 1.0
+ },
+ "products": {
+  "wind": {
+   "title": "ECMWF 10 m wind and its speed, wind at 250 hPa, 2 m and 850 hPa temperature, cloud cover, sea-level pressure and 500 hPa heights",
+   "roots": [
+    "wind.json",
+    "air.json",
+    "cloud.json",
+    "air-850.json",
+    "hgt500-ecmwf.json",
+    "mslp-ecmwf.json",
+    "wspd-ecmwf.json",
+    "jet-ecmwf.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T12:23:31Z",
+   "updated": "2027-01-02T11:21:02Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T00:00:00Z",
+   "source": "ECMWF IFS",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.39,
+   "nearestOffsetHours": 0.39
+  },
+  "heights": {
+   "title": "ECMWF 500 hPa height contours",
+   "roots": [
+    "gh-500.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T12:23:31Z",
+   "updated": "2027-01-02T11:21:02Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T00:00:00Z",
+   "source": "ECMWF IFS",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.39,
+   "nearestOffsetHours": 0.39
+  },
+  "waves": {
+   "title": "ECWAM significant wave height, peak and mean wave period and mean wave direction",
+   "roots": [
+    "waves.json",
+    "wavepp-ecmwf.json",
+    "wavemp-ecmwf.json",
+    "wavedir-ecmwf.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T12:23:31Z",
+   "updated": "2027-01-02T11:21:02Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T00:00:00Z",
+   "source": "ECMWF ECWAM",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.39,
+   "nearestOffsetHours": 0.39
+  },
+  "weather": {
+   "title": "ECMWF wind gusts, dew point, feels-like temperature, precipitation rate, storm energy (CAPE) and snow depth",
+   "roots": [
+    "gust-ecmwf.json",
+    "dew-ecmwf.json",
+    "feels-ecmwf.json",
+    "prate-ecmwf.json",
+    "cape-ecmwf.json",
+    "snod-ecmwf.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T12:23:31Z",
+   "updated": "2027-01-02T11:21:02Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T00:00:00Z",
+   "source": "ECMWF IFS",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.39,
+   "nearestOffsetHours": 0.39
+  },
+  "sky": {
+   "title": "ECMWF precipitation type, low, middle and high cloud cover, and precipitable water",
+   "roots": [
+    "ptype-ecmwf.json",
+    "cloudlow-ecmwf.json",
+    "cloudmid-ecmwf.json",
+    "cloudhigh-ecmwf.json",
+    "pwat-ecmwf.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T12:23:31Z",
+   "updated": "2027-01-02T11:21:02Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T00:00:00Z",
+   "source": "ECMWF IFS",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.39,
+   "nearestOffsetHours": 0.39
+  },
+  "raintotal-ecmwf": {
+   "title": "Rain and melted snow forecast, next 6 hours to 7 days, the world (ECMWF)",
+   "roots": [
+    "raintotal-ecmwf.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T12:23:31Z",
+   "updated": "2027-01-02T09:21:40Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T00:00:00Z",
+   "source": "ECMWF, Integrated Forecasting System (IFS), open data",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.39,
+   "nearestOffsetHours": 0.39,
+   "health": {
+    "raintotal-ecmwf": {
+     "root": "raintotal-ecmwf.json",
+     "servers": [
+      {
+       "name": "ECMWF's copy on Google's cloud",
+       "state": "ok",
+       "asked": 1,
+       "unanswered": 0,
+       "kept": 0,
+       "failedRuns": 0
+      }
+     ]
+    }
+   }
+  },
+  "snowtotal-ecmwf": {
+   "title": "Snow forecast, next 6 hours to 7 days, the world (ECMWF)",
+   "roots": [
+    "snowtotal-ecmwf.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T12:23:31Z",
+   "updated": "2027-01-02T09:21:40Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T00:00:00Z",
+   "source": "ECMWF, Integrated Forecasting System (IFS), open data",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.39,
+   "nearestOffsetHours": 0.39,
+   "health": {
+    "snowtotal-ecmwf": {
+     "root": "snowtotal-ecmwf.json",
+     "servers": [
+      {
+       "name": "ECMWF's copy on Google's cloud",
+       "state": "ok",
+       "asked": 1,
+       "unanswered": 0,
+       "kept": 0,
+       "failedRuns": 0
+      }
+     ]
+    }
+   }
+  },
+  "raintotal-ecmwf-fell": {
+   "title": "Rain and melted snow that fell, last 6 hours to 7 days, the world (ECMWF)",
+   "roots": [
+    "raintotal-ecmwf-fell.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T12:23:31Z",
+   "updated": "2027-01-02T12:23:31Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": null,
+   "source": "ECMWF, Integrated Forecasting System (IFS), open data",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.39,
+   "nearestOffsetHours": 0.39,
+   "health": {
+    "raintotal-ecmwf-fell": {
+     "root": "raintotal-ecmwf-fell.json",
+     "servers": [
+      {
+       "name": "ECMWF's copy on Google's cloud",
+       "state": "ok",
+       "asked": 1,
+       "unanswered": 0,
+       "kept": 0,
+       "failedRuns": 0
+      }
+     ]
+    }
+   }
+  },
+  "snowtotal-ecmwf-fell": {
+   "title": "Snow that fell, last 6 hours to 7 days, the world (ECMWF)",
+   "roots": [
+    "snowtotal-ecmwf-fell.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T12:23:31Z",
+   "updated": "2027-01-02T12:23:31Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": null,
+   "source": "ECMWF, Integrated Forecasting System (IFS), open data",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.39,
+   "nearestOffsetHours": 0.39,
+   "health": {
+    "snowtotal-ecmwf-fell": {
+     "root": "snowtotal-ecmwf-fell.json",
+     "servers": [
+      {
+       "name": "ECMWF's copy on Google's cloud",
+       "state": "ok",
+       "asked": 1,
+       "unanswered": 0,
+       "kept": 0,
+       "failedRuns": 0
+      }
+     ]
+    }
+   }
+  }
+ }
+}

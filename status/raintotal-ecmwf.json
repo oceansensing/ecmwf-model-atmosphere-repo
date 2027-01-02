@@ -1,0 +1,85 @@
+{
+ "schema": 1,
+ "product": "raintotal-ecmwf",
+ "title": "Rain and melted snow forecast, next 6 hours to 7 days, the world (ECMWF)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T12:23:31Z",
+ "began": "2027-01-02T12:21:18Z",
+ "updated": "2027-01-02T09:21:40Z",
+ "hour": "2027-01-02T12:00:00Z",
+ "modelRun": "2027-01-02T00:00:00Z",
+ "source": "ECMWF, Integrated Forecasting System (IFS), open data",
+ "hours": [
+  "2027-01-02T12:00:00Z"
+ ],
+ "files": {
+  "raintotal-ecmwf-108h.json": {
+   "bytes": 3245122
+  },
+  "raintotal-ecmwf-12h.json": {
+   "bytes": 2478065
+  },
+  "raintotal-ecmwf-132h.json": {
+   "bytes": 3342875
+  },
+  "raintotal-ecmwf-156h.json": {
+   "bytes": 3422511
+  },
+  "raintotal-ecmwf-18h.json": {
+   "bytes": 2568670
+  },
+  "raintotal-ecmwf-24h.json": {
+   "bytes": 2646582
+  },
+  "raintotal-ecmwf-30h.json": {
+   "bytes": 2713705
+  },
+  "raintotal-ecmwf-36h.json": {
+   "bytes": 2771092
+  },
+  "raintotal-ecmwf-42h.json": {
+   "bytes": 2820557
+  },
+  "raintotal-ecmwf-48h.json": {
+   "bytes": 2874559
+  },
+  "raintotal-ecmwf-54h.json": {
+   "bytes": 2925482
+  },
+  "raintotal-ecmwf-60h.json": {
+   "bytes": 2971124
+  },
+  "raintotal-ecmwf-66h.json": {
+   "bytes": 3014678
+  },
+  "raintotal-ecmwf-6h.json": {
+   "bytes": 2364332
+  },
+  "raintotal-ecmwf-84h.json": {
+   "bytes": 3122381
+  },
+  "raintotal-ecmwf.coverage.json": {
+   "bytes": 2076672
+  },
+  "raintotal-ecmwf.json": {
+   "bytes": 3056808,
+   "sha256": "0580520f3aab4553ea302f3c3e091606ff6fa2301c6577a128f23c296dd0d344"
+  }
+ },
+ "health": {
+  "raintotal-ecmwf": {
+   "root": "raintotal-ecmwf.json",
+   "servers": [
+    {
+     "name": "ECMWF's copy on Google's cloud",
+     "state": "ok",
+     "asked": 1,
+     "unanswered": 0,
+     "kept": 0,
+     "failedRuns": 0
+    }
+   ]
+  }
+ }
+}

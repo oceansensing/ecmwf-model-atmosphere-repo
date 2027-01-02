@@ -1,0 +1,60 @@
+{
+ "schema": 1,
+ "product": "weather",
+ "title": "ECMWF wind gusts, dew point, feels-like temperature, precipitation rate, storm energy (CAPE) and snow depth",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T12:23:31Z",
+ "began": "2027-01-02T12:21:16Z",
+ "updated": "2027-01-02T11:21:02Z",
+ "hour": "2027-01-02T12:00:00Z",
+ "modelRun": "2027-01-02T00:00:00Z",
+ "source": "ECMWF IFS",
+ "hours": [
+  "2027-01-02T12:00:00Z"
+ ],
+ "files": {
+  "cape-ecmwf.json": {
+   "bytes": 2788542,
+   "sha256": "e9318b8c3edb90d674f68a558c302f1bf170120c084bf3daaac1170e4f995b51"
+  },
+  "cape-ecmwf.v20270102T1200Z.json": {
+   "bytes": 2785694
+  },
+  "dew-ecmwf.json": {
+   "bytes": 5311770,
+   "sha256": "36d9df589beb816311a84bb956c94ce071ed56db06652b322ce6ca121aa487dc"
+  },
+  "dew-ecmwf.v20270102T1200Z.json": {
+   "bytes": 5308947
+  },
+  "feels-ecmwf.json": {
+   "bytes": 5436019,
+   "sha256": "5ca82c49956a96442976b0f14ecf985dc320387017871aa82a5d09e810afccdb"
+  },
+  "feels-ecmwf.v20270102T1200Z.json": {
+   "bytes": 5433146
+  },
+  "gust-ecmwf.json": {
+   "bytes": 4537398,
+   "sha256": "4f6515395daa3487f75d8ae7fd717eac91f43c42e9a6284546f7eda91d41c39d"
+  },
+  "gust-ecmwf.v20270102T1200Z.json": {
+   "bytes": 4534550
+  },
+  "prate-ecmwf.json": {
+   "bytes": 4595372,
+   "sha256": "956dedc9df9e35b3e7c8109958da10b5da4a68de840a0e5ca9e7484d6dacbd21"
+  },
+  "prate-ecmwf.v20270102T1200Z.json": {
+   "bytes": 4592499
+  },
+  "snod-ecmwf.json": {
+   "bytes": 2594800,
+   "sha256": "453092098fb1ee9ab94196fb8c62526735cd3510319ce2bac0e580d84ae765a7"
+  },
+  "snod-ecmwf.v20270102T1200Z.json": {
+   "bytes": 2591952
+  }
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "schema": 1,
+ "product": "sky",
+ "title": "ECMWF precipitation type, low, middle and high cloud cover, and precipitable water",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T12:23:31Z",
+ "began": "2027-01-02T12:21:17Z",
+ "updated": "2027-01-02T11:21:02Z",
+ "hour": "2027-01-02T12:00:00Z",
+ "modelRun": "2027-01-02T00:00:00Z",
+ "source": "ECMWF IFS",
+ "hours": [
+  "2027-01-02T12:00:00Z"
+ ],
+ "files": {
+  "cloudhigh-ecmwf.json": {
+   "bytes": 2632989,
+   "sha256": "8c088782dee904a0f4a482a347eb5ad5890adea576d739706387960394665113"
+  },
+  "cloudhigh-ecmwf.v20270102T1200Z.json": {
+   "bytes": 2630016
+  },
+  "cloudlow-ecmwf.json": {
+   "bytes": 2989147,
+   "sha256": "4a0146722757d2625b6a01a79e985592107500b42faed29f4145938b085d9921"
+  },
+  "cloudlow-ecmwf.v20270102T1200Z.json": {
+   "bytes": 2986199
+  },
+  "cloudmid-ecmwf.json": {
+   "bytes": 2634873,
+   "sha256": "f452ea4ca0ec52fff8bc1338dea1628fe966967b2e067a3341115e5f4f18cf0e"
+  },
+  "cloudmid-ecmwf.v20270102T1200Z.json": {
+   "bytes": 2631925
+  },
+  "ptype-ecmwf.json": {
+   "bytes": 2080262,
+   "sha256": "fe183169105f5bdafcae9a0df675789a2d9e892594e008d3ac0b5ea3598863ae"
+  },
+  "ptype-ecmwf.v20270102T1200Z.json": {
+   "bytes": 2077389
+  },
+  "pwat-ecmwf.json": {
+   "bytes": 4714007,
+   "sha256": "83eebf49ff69e8947d1ca0fa8c87f2be6957c791568a62f78c6418666055ef46"
+  },
+  "pwat-ecmwf.v20270102T1200Z.json": {
+   "bytes": 4711159
+  }
+ }
+}

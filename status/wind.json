@@ -1,0 +1,74 @@
+{
+ "schema": 1,
+ "product": "wind",
+ "title": "ECMWF 10 m wind and its speed, wind at 250 hPa, 2 m and 850 hPa temperature, cloud cover, sea-level pressure and 500 hPa heights",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T12:23:31Z",
+ "began": "2027-01-02T12:21:16Z",
+ "updated": "2027-01-02T11:21:02Z",
+ "hour": "2027-01-02T12:00:00Z",
+ "modelRun": "2027-01-02T00:00:00Z",
+ "source": "ECMWF IFS",
+ "hours": [
+  "2027-01-02T12:00:00Z"
+ ],
+ "files": {
+  "air-850.json": {
+   "bytes": 5264909,
+   "sha256": "b9624ce9fda09e02ea27c385c1e70d16ccd14d11b1a76c6a2945a55b1a4f00fb"
+  },
+  "air-850.v20270102T1200Z.json": {
+   "bytes": 5262136
+  },
+  "air.json": {
+   "bytes": 5283542,
+   "sha256": "c4fc1520693c6f1993f59d6c8fa7cb4bdf2efa996ac88c93c42826229573398b"
+  },
+  "air.v20270102T1200Z.json": {
+   "bytes": 5280869
+  },
+  "cloud.json": {
+   "bytes": 4707322,
+   "sha256": "35b2d59ca01d2f186379780845f572da7bd0baf38537a33f482d2d5afd382c92"
+  },
+  "cloud.v20270102T1200Z.json": {
+   "bytes": 4704599
+  },
+  "hgt500-ecmwf.json": {
+   "bytes": 7270784,
+   "sha256": "dec5cc44ae1710384ec8582870b2165cef997328a7c8ea9494cba42b9b770599"
+  },
+  "hgt500-ecmwf.v20270102T1200Z.json": {
+   "bytes": 7267886
+  },
+  "jet-ecmwf.json": {
+   "bytes": 2495182,
+   "sha256": "1972501acb91def5c7d80807b4034c0e9bcf299384c116123e3243bbac0ffe3b"
+  },
+  "jet-ecmwf.v20270102T1200Z.json": {
+   "bytes": 2489535
+  },
+  "mslp-ecmwf.json": {
+   "bytes": 7025078,
+   "sha256": "46c01c6e65bdb731c1fffd93df41413c4e91fed32846af7e330031c432008a5a"
+  },
+  "mslp-ecmwf.v20270102T1200Z.json": {
+   "bytes": 7022230
+  },
+  "wind.json": {
+   "bytes": 9516077,
+   "sha256": "83567c26a226c939486f3a0f56c5d6b5f4e61f4f7f19a30a68304631b44f66f0"
+  },
+  "wind.v20270102T1200Z.json": {
+   "bytes": 9510680
+  },
+  "wspd-ecmwf.json": {
+   "bytes": 4322799,
+   "sha256": "646520fb922f90c19c49ac800dccd183045eb2e23305098dc9f7eb68a8dcdd24"
+  },
+  "wspd-ecmwf.v20270102T1200Z.json": {
+   "bytes": 4319951
+  }
+ }
+}

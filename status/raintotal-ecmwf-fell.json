@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "product": "raintotal-ecmwf-fell",
+ "title": "Rain and melted snow that fell, last 6 hours to 7 days, the world (ECMWF)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T12:23:31Z",
+ "began": "2027-01-02T12:21:27Z",
+ "updated": "2027-01-02T12:23:31Z",
+ "hour": "2027-01-02T12:00:00Z",
+ "modelRun": null,
+ "source": "ECMWF, Integrated Forecasting System (IFS), open data",
+ "hours": [
+  "2027-01-02T12:00:00Z"
+ ],
+ "files": {
+  "raintotal-ecmwf-fell-120h.json": {
+   "bytes": 3277494
+  },
+  "raintotal-ecmwf-fell-12h.json": {
+   "bytes": 2484477
+  },
+  "raintotal-ecmwf-fell-144h.json": {
+   "bytes": 3371023
+  },
+  "raintotal-ecmwf-fell-168h.json": {
+   "bytes": 3445759
+  },
+  "raintotal-ecmwf-fell-48h.json": {
+   "bytes": 2901920
+  },
+  "raintotal-ecmwf-fell-6h.json": {
+   "bytes": 2373524
+  },
+  "raintotal-ecmwf-fell-72h.json": {
+   "bytes": 3059066
+  },
+  "raintotal-ecmwf-fell-96h.json": {
+   "bytes": 3174787
+  },
+  "raintotal-ecmwf-fell.coverage.json": {
+   "bytes": 2076672
+  },
+  "raintotal-ecmwf-fell.json": {
+   "bytes": 2669793,
+   "sha256": "d56043fba2d28522a6722805ee23ce916392d614e88da5e675ae01a90e85195b"
+  }
+ },
+ "health": {
+  "raintotal-ecmwf-fell": {
+   "root": "raintotal-ecmwf-fell.json",
+   "servers": [
+    {
+     "name": "ECMWF's copy on Google's cloud",
+     "state": "ok",
+     "asked": 1,
+     "unanswered": 0,
+     "kept": 0,
+     "failedRuns": 0
+    }
+   ]
+  }
+ }
+}
